@@ -1,0 +1,24 @@
+{
+  "name": "arc-boring-vault-agent-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Off-chain agent + merkle policy builder for a merkle-bounded BoringVault on Arc",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build-tree": "tsx src/merkle/buildTrees.ts",
+    "agent": "tsx src/keeper/runAgent.ts",
+    "price": "tsx src/keeper/pricer.ts"
+  },
+  "dependencies": {
+    "viem": "2.21.45"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.7.0"
+  },
+  "overrides": {
+    "ox": "0.1.2"
+  }
+}

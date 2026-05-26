@@ -19,8 +19,8 @@ export const ADDR = {
   // base + venues (Arc Testnet)
   USDC: "0x3600000000000000000000000000000000000000" as Hex,
   EURC: "0x89B50855Aa3bE2F677cD6303Cec089B5F319D72a" as Hex,
-  USYC: "0x0000000000000000000000000000000000000000" as Hex, // set to the USYC token (or a mock) you target
-  USYC_TELLER: "0x0000000000000000000000000000000000000000" as Hex, // USYC teller (deposit/redeem)
+  USYC: "0xC8f0a1d3E0d8520DFAd5051592C12d05cc8F88C8" as Hex, // USYC token on Arc Testnet (verified on arcscan); swap if you target a different MMF
+  USYC_TELLER: "0xD8173fEC538ba368d93424D4424a2771C39d45AF" as Hex, // mock USYC teller (no Entitlements allowlist — fine for demos); replace with the real Teller once your vault is allowlisted by Circle
   CCTP_TOKEN_MESSENGER: "0x8FE6B999Dc680CcFDD5Bf7EB0974218be2542DAA" as Hex,
   CCTP_DOMAIN: 26,
 
@@ -32,7 +32,9 @@ export const ADDR = {
   JOURNAL: "0x0000000000000000000000000000000000000000" as Hex,
   AGENT: "0x0000000000000000000000000000000000000000" as Hex, // the keeper EOA (== AGENT at deploy)
 
-  // CCTP example: the recipient is pinned in the leaf so the agent can only bridge to it
+  // CCTP example: the recipient is pinned in the leaf so the agent can only bridge to it.
+  // Deployment-specific — set this to your sister vault on the destination chain before
+  // rebuilding the merkle root, or the bridge action will revert (recipient mismatch).
   REMOTE_RECIPIENT: "0x0000000000000000000000000000000000000000" as Hex,
   REMOTE_CCTP_DOMAIN: 6, // e.g. Base = 6
 } as const;

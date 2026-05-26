@@ -5,7 +5,7 @@
 that decides within those bounds, and log its reasoning on-chain. The agent can be wrong, hallucinate,
 or be compromised — and still cannot move a cent outside its pre-approved policy.
 
-<!-- replace OWNER/REPO after pushing --> ![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/yashishkhurana/arc-boring-vault-agent-kit/actions/workflows/ci.yml/badge.svg)
 
 > Built for the Agora Agents Hackathon (Arc OSS). Settles on Arc — gas in USDC, sub-second finality.
 
